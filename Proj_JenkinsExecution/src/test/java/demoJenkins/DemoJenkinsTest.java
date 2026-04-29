@@ -3,7 +3,7 @@ package demoJenkins;
 import org.testng.Reporter;
 import org.testng.annotations.Test;
 
-public class DemoJenkins {
+public class DemoJenkinsTest {
 
 	@Test
 public void test() {
